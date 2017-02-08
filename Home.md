@@ -14,7 +14,7 @@ Many of the chapter notes link to resources that use the [Haskell language](http
 
 __Chapters:__
 
-* [Chapter 1: What is functional programming?](https://github.com/fpinscala/fpinscala/wiki/Chapter-1:-What-is-functional-programming%3F)
+* [Chapter 1: What is functional programming?](https://github.com/devhak2/fpinscala/wiki/Chapter-1:-What-is-functional-programming%3F)
 * [Chapter 2: Getting started](https://github.com/fpinscala/fpinscala/wiki/Chapter-2:-Getting-started)
 * [Chapter 3: Functional data structures](https://github.com/fpinscala/fpinscala/wiki/Chapter-3:-Functional-data-structures)
 * [Chapter 4: Handling errors without exceptions](https://github.com/fpinscala/fpinscala/wiki/Chapter-4:-Handling-errors-without-exceptions)
